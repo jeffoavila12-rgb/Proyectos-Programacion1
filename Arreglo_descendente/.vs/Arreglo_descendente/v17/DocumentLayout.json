@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Arreglo_descendente\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54620DC3-2D1B-4283-8BBA-867894930804}|Arreglo_descendente\\Arreglo_descendente.vcxproj|C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Arreglo_descendente\\Arreglo_descendente\\Arreglo_descendente.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54620DC3-2D1B-4283-8BBA-867894930804}|Arreglo_descendente\\Arreglo_descendente.vcxproj|solutionrelative:Arreglo_descendente\\Arreglo_descendente.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Arreglo_descendente.cpp",
+              "DocumentMoniker": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Arreglo_descendente\\Arreglo_descendente\\Arreglo_descendente.cpp",
+              "RelativeDocumentMoniker": "Arreglo_descendente\\Arreglo_descendente.cpp",
+              "ToolTip": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Arreglo_descendente\\Arreglo_descendente\\Arreglo_descendente.cpp",
+              "RelativeToolTip": "Arreglo_descendente\\Arreglo_descendente.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-28T03:55:35.787Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

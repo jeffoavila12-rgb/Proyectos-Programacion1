@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Arrego_Ascendente\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80D063A9-B7E7-455C-A4AF-00B182BFBB60}|Arrego_Ascendente\\Arrego_Ascendente.vcxproj|C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Arrego_Ascendente\\Arrego_Ascendente\\Arrego_Ascendente.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80D063A9-B7E7-455C-A4AF-00B182BFBB60}|Arrego_Ascendente\\Arrego_Ascendente.vcxproj|solutionrelative:Arrego_Ascendente\\Arrego_Ascendente.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Arrego_Ascendente.cpp",
+              "DocumentMoniker": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Arrego_Ascendente\\Arrego_Ascendente\\Arrego_Ascendente.cpp",
+              "RelativeDocumentMoniker": "Arrego_Ascendente\\Arrego_Ascendente.cpp",
+              "ToolTip": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Arrego_Ascendente\\Arrego_Ascendente\\Arrego_Ascendente.cpp",
+              "RelativeToolTip": "Arrego_Ascendente\\Arrego_Ascendente.cpp",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwCQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-28T03:59:50.641Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

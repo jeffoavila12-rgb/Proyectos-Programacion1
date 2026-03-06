@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Tablas de multiplicacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F14523A-D622-4A3E-A824-5A9F32063C61}|Tablas de multiplicacion\\Tablas de multiplicacion.vcxproj|C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Tablas de multiplicacion\\Tablas de multiplicacion\\Tablas de multiplicacion.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F14523A-D622-4A3E-A824-5A9F32063C61}|Tablas de multiplicacion\\Tablas de multiplicacion.vcxproj|solutionrelative:Tablas de multiplicacion\\Tablas de multiplicacion.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tablas de multiplicacion.cpp",
+              "DocumentMoniker": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Tablas de multiplicacion\\Tablas de multiplicacion\\Tablas de multiplicacion.cpp",
+              "RelativeDocumentMoniker": "Tablas de multiplicacion\\Tablas de multiplicacion.cpp",
+              "ToolTip": "C:\\Users\\jeffo\\OneDrive\\Desktop\\Proyectos programacion1\\Tablas de multiplicacion\\Tablas de multiplicacion\\Tablas de multiplicacion.cpp",
+              "RelativeToolTip": "Tablas de multiplicacion\\Tablas de multiplicacion.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T20:20:41.489Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
